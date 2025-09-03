@@ -1,0 +1,17 @@
+# Compilés Java
+*.class
+/bin/
+/out/
+/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Systèmes
+.DS_Store
+Thumbs.db
